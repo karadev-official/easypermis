@@ -9,3 +9,9 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+/* Ajout couleur globale */
+@theme {
+    --color-primary: #1c4961;
+    --color-secondary: #7dbbc3;
+}
