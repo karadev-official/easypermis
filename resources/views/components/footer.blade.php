@@ -10,7 +10,7 @@ new class extends Component
 
 <div>
     {{-- trois colonnes --}}
-    <div class="max-w-6xl mx-auto py-8 rounded-lg flex flex-col md:flex-row md:items-start md:justify-around gap-8">
+    <div class="max-w-6xl mx-auto py-8 rounded-lg flex flex-col md:flex-row md:items-start md:justify-between gap-8">
         <div class="flex flex-col gap-2 mb-4 md:mb-0 text-white text-shadow-xs text-shadow-black">
             <a href="">Contactez-nous</a>
             <a href="">Qui sommes-nous ?</a>
