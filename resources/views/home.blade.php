@@ -164,6 +164,14 @@
                     </div>
                 </div>
             </div>
+            <div>
+                {{-- button vers la page des réalisations --}}
+                <div class="text-center mt-10">
+                    <a href="#" class="px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition duration-300">
+                        Voir toutes nos réalisations
+                    </a>
+                </div>
+            </div>
         </div>
     </div>
 
