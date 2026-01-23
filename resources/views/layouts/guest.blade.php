@@ -35,6 +35,7 @@
         <div class="overflow-auto">
             @yield('content')
         </div>
+        
         <div class="bg-gray-800">
             <livewire:footer />
         </div>

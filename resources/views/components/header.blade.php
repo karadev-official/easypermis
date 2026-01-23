@@ -19,16 +19,16 @@ new class extends Component
     <nav class="text-white text-2xl mt-4 md:mt-0">
         <ul class="flex gap-12">
             <li class="cursor-pointer">
-                <a href="{{ route('home') }}" class="hover:text-gray-300 text-shadow-xs text-shadow-black">Accueil</a>
+                <a href="{{ route('home') }}" class="hover:text-gray-300 text-shadow-xs text-shadow-black {{ request()->routeIs('home') ? 'font-bold text-gray-300' : '' }}">Accueil</a>
             </li>
             <li class="cursor-pointer">
-                <a href="#" class="hover:text-gray-300 text-shadow-xs text-shadow-black">Tarifs</a>
+                <a href="{{ route('tarifs') }}" class="hover:text-gray-300 text-shadow-xs text-shadow-black {{ request()->routeIs('tarifs') ? 'font-bold text-gray-300' : '' }}">Tarifs</a>
             </li>
             <li class="cursor-pointer">
-                <a href="#" class="hover:text-gray-300 text-shadow-xs text-shadow-black">Réalisations</a>
+                <a href="{{ route('realisations') }}" class="hover:text-gray-300 text-shadow-xs text-shadow-black {{ request()->routeIs('realisations') ? 'font-bold text-gray-300' : '' }}">Réalisations</a>
             </li>
             <li class="cursor-pointer">
-                <a href="#" class="hover:text-gray-300 text-shadow-xs text-shadow-black">Contact</a>
+                <a href="{{ route('contact') }}" class="hover:text-gray-300 text-shadow-xs text-shadow-black {{ request()->routeIs('contact') ? 'font-bold text-gray-300' : '' }}">Contact</a>
             </li>
         </ul>
     </nav>

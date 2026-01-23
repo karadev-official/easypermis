@@ -10,4 +10,19 @@ class HomeController extends Controller
     {
         return view('home');
     }
+
+    public function tarifs()
+    {
+        return view('tarifs');
+    }
+
+    public function realisations()
+    {
+        return view('realisations');
+    }
+
+    public function contact()
+    {
+        return view('contact');
+    }
 }

@@ -39,13 +39,13 @@
                 <p class="text-gray-700 mt-2">Taux de satisfaction client</p>
             </div>
             <div>
-                <h3 class="text-3xl font-semibold text-blue-600">72h</h3>
+                <h3 class="text-3xl font-semibold text-blue-600">10j</h3>
                 <p class="text-gray-700 mt-2">Délai moyen de traitement</p>
             </div>
         </div>
         {{-- button Vers Offres --}}
         <div class="text-center mt-8">
-            <a href="#" class="px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition duration-300">
+            <a href="{{ route('tarifs') }}" class="px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition duration-300">
                 Découvrez nos offres
             </a>
         </div>
@@ -167,7 +167,7 @@
             <div>
                 {{-- button vers la page des réalisations --}}
                 <div class="text-center mt-10">
-                    <a href="#" class="px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition duration-300">
+                    <a target="_blank" href="{{ route('realisations') }}" class="px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition duration-300">
                         Voir toutes nos réalisations
                     </a>
                 </div>
